@@ -1,0 +1,18 @@
+{
+	"version": 1,
+	"changelists": [
+		{
+			"guid": "00000000000000000000000000000000",
+			"description": "Default Uncontrolled Changelist",
+			"files": [
+				"C:/Users/vivia/Documents/Unreal Projects/CGT215/Content/StarterContent/Architecture/Floor_400x400.uasset",
+				"C:/Users/vivia/Documents/Unreal Projects/CGT215/Content/Lecture01_Exercise1/BP_Hello.uasset",
+				"C:/Users/vivia/Documents/Unreal Projects/CGT215/Content/Lecture01_Exercise1/Lecture1_Exercise1_Map.umap",
+				"C:/Users/vivia/Documents/Unreal Projects/CGT215/Content/Lecture03_Exercise1/BP_Construction.uasset",
+				"C:/Users/vivia/Documents/Unreal Projects/CGT215/Content/Lecture03_Exercise1/Lexture03_Exercise1_Map.umap",
+				"C:/Users/vivia/Documents/Unreal Projects/CGT215/Content/Lecture03_Exercise2/BP_Explosion.uasset",
+				"C:/Users/vivia/Documents/Unreal Projects/CGT215/Content/Lecture03_Exercise2/Lecture03_Exercise2_Map.umap"
+			]
+		}
+	]
+}
